@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&pause=1000&color=9D4EDD&center=true&vCenter=true&width=700&height=70&lines=⚡+BLOCK'S+DEV;BLOCKCHAIN+ARCHITECT;OFFENSIVE+SECURITY+EXPERT;SOLANA+%26+EVM+MASTER" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&pause=1000&color=9D4EDD&center=true&vCenter=true&width=700&height=70&lines=⚡+BLOCK'S+DEV;FULL+DEGEN+BUILDER;SOLANA+%26+EVM+COOKER;BOTS+%26+LOCAL+LLM+ADDICT" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -8,18 +8,18 @@
 
 ---
 
-## ⚡ "Code is Law. Security is Mandatory."
+## ⚡ "Apes together strong. Code ships faster than narratives."
 
-High-performance Full-Stack & Blockchain Specialist. I don't just "build" apps; I architect scalable, battle-hardened DeFi protocols where innovation meets offensive security.
+Full-Stack, On-Chain & Local AI degen. Je ne fais pas juste des "petits projets" : je ship des dApps qui tournent à fond, des smart contracts qui tapent fort, des bots qui farm la latence et des LLMs locaux qui ne dorment jamais.
 
 <div align="left">
   <img align="right" width="400" src="https://github-readme-stats.vercel.app/api?username=Bulls-Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
-* **🛡️ Blockchain Architecture**: Designing secure DeFi protocols and complex Smart Contracts (Solidity & Rust/Anchor).
-* **💻 Full-Stack Mastery**: Engineering high-performance DApps using Next.js, TypeScript, and Node.js.
-* **⚡ Off-Chain Engineering**: High-frequency trading bots, optimized mining systems, and Jito-enabled execution engines.
-* **🔍 Security First**: My obsession is identifying vulnerabilities before they exist. Every line of code is audited with a hacker's mindset.
-* **🎯 Mission**: Pushing the boundaries of decentralization with agility and technical rigor.
+- **🦍 On-Chain & DeFi**: Smart contracts & protocoles degen sur Solana (Rust/Anchor), EVM, Hardhat & Foundry.
+- **⚡ Full-Stack & Execution**: Frontends nerveux (React / Next.js), APIs REST et moteurs off-chain / automatisation qui claquent.
+- **🤖 Local AI & LLM**: Modèles de langage, inférence & déploiement local branchés direct dans les apps.
+- **🖥️ Infra & Grind**: Linux, Windows Server, Active Directory, Docker & déploiement cloud pour que rien ne lâche en pleine session.
+- **🎯 Mission**: Coder tard, casser les limites, ship vite et envoyer du lourd sur la chain.
 </div>
 
 <br clear="both" />
@@ -28,8 +28,8 @@ High-performance Full-Stack & Blockchain Specialist. I don't just "build" apps; 
 
 ## 🛠️ Technical Arsenal
 
-### ⛓️ L1 / L2 Ecosystems
-`Solana (Rust/Anchor)` • `Ethereum (Solidity)` • `BSC` • `Base` • `Polygon`
+### ⛓️ L1 / L2 & Web3 Playground
+`Solana (Rust/Anchor)` • `Ethereum (Solidity)` • `BNB Chain` • `BSC` • `Base` • `Polygon` • `Hardhat` • `Foundry` • `dApps`
 
 ### 💻 Development Suite & Web3 Arsenal
 
@@ -40,33 +40,39 @@ High-performance Full-Stack & Blockchain Specialist. I don't just "build" apps; 
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=rust" width="50" /><br />Rust / Anchor</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=solidity" width="50" /><br />Solidity</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=python" width="50" /><br />Python</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=cpp" width="50" /><br />C++</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=bash" width="50" /><br />Bash</td>
   </tr>
   <tr>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=react" width="50" /><br />React.js</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=react" width="50" /><br />React</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nextjs" width="50" /><br />Next.js</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=tailwind" width="50" /><br />Tailwind CSS</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=threejs" width="50" /><br />Three.js</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=framer" width="50" /><br />Framer Motion</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=html" width="50" /><br />HTML5/CSS3</td>
-  </tr>
-  <tr>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs" width="50" /><br />Node.js</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=express" width="50" /><br />Express</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=fastapi" width="50" /><br />FastAPI</td>
-    <td align="center" width="120"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="50" /><br />Ethers / Web3.js</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=ipfs" width="50" /><br />IPFS</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=mysql" width="50" /><br />MySQL</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=html" width="50" /><br />HTML / CSS</td>
   </tr>
   <tr>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=postgres" width="50" /><br />PostgreSQL</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=mongodb" width="50" /><br />MongoDB</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=firebase" width="50" /><br />Firebase</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=docker" width="50" /><br />Docker</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=aws" width="50" /><br />AWS</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=linux" width="50" /><br />Linux</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=git" width="50" /><br />Git / CI-CD</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=git" width="50" /><br />Git / GitHub</td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=vscode" width="50" /><br />VS Code</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=fastapi" width="50" /><br />FastAPI</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=threejs" width="50" /><br />Three.js</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=framer" width="50" /><br />Framer Motion</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=aws" width="50" /><br />AWS / Cloud</td>
+    <td align="center" width="120"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="50" /><br />Web3 / Local AI</td>
   </tr>
 </table>
+
+### 🧩 Stack & Modules (01 → 06)
+
+| `01` Langages | `02` Développement web | `03` Systèmes & Cloud | `04` Web3 & blockchain | `05` IA locale & LLM | `06` Données & outils |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| • HTML<br>• CSS<br>• JavaScript<br>• TypeScript<br>• Python<br>• Rust<br>• Solidity<br>• Bash | • React<br>• Next.js<br>• Node.js<br>• Express<br>• Tailwind CSS<br>• API REST | • Linux<br>• Windows Server<br>• Active Directory<br>• Docker<br>• Déploiement cloud<br>• Administration serveur | • Solana<br>• Ethereum<br>• BNB Chain<br>• dApps<br>• Smart contracts<br>• Hardhat<br>• Foundry | • Modèles de langage<br>• Déploiement local<br>• Inférence<br>• Intégration aux applications | • PostgreSQL<br>• MongoDB<br>• Firebase<br>• Git<br>• GitHub<br>• VS Code<br>• Automatisation |
 
 ---
 
@@ -92,5 +98,5 @@ High-performance Full-Stack & Blockchain Specialist. I don't just "build" apps; 
 </p>
 
 <div align="center">
-  <sub>"Don't trust, verify." • Built by <b>Block'sDev</b></sub>
+  <sub>"Send it or stay broke." • Built by <b>Block'sDev</b></sub>
 </div>
