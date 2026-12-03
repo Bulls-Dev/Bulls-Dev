@@ -10,16 +10,16 @@
 
 ## ⚡ "Apes together strong. Code ships faster than narratives."
 
-Full-Stack, On-Chain & Local AI degen. Je ne fais pas juste des "petits projets" : je ship des dApps qui tournent à fond, des smart contracts qui tapent fort, des bots qui farm la latence et des LLMs locaux qui ne dorment jamais.
+Full-Stack, On-Chain & Local AI degen. I don't build basic side toys—I ship high-speed dApps, hard-hitting smart contracts, latency-hunting bots, and local LLMs that never sleep.
 
 <div align="left">
   <img align="right" width="400" src="https://github-readme-stats.vercel.app/api?username=Bulls-Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
-- **🦍 On-Chain & DeFi**: Smart contracts & protocoles degen sur Solana (Rust/Anchor), EVM, Hardhat & Foundry.
-- **⚡ Full-Stack & Execution**: Frontends nerveux (React / Next.js), APIs REST et moteurs off-chain / automatisation qui claquent.
-- **🤖 Local AI & LLM**: Modèles de langage, inférence & déploiement local branchés direct dans les apps.
-- **🖥️ Infra & Grind**: Linux, Windows Server, Active Directory, Docker & déploiement cloud pour que rien ne lâche en pleine session.
-- **🎯 Mission**: Coder tard, casser les limites, ship vite et envoyer du lourd sur la chain.
+- **🦍 On-Chain & DeFi**: Smart contracts & degen protocols on Solana (Rust/Anchor), EVM, Hardhat & Foundry.
+- **⚡ Full-Stack & Execution**: Fast frontends (React / Next.js), REST APIs & automation/off-chain engines that hit hard.
+- **🤖 Local AI & LLM**: Language models, local deployment & inference wired straight into apps.
+- **🖥️ Infra & Grind**: Linux, Windows Server, Active Directory, Docker & cloud deployments so nothing drops mid-session.
+- **🎯 Mission**: Code late, break limits, ship fast & send it on-chain.
 </div>
 
 <br clear="both" />
@@ -70,9 +70,9 @@ Full-Stack, On-Chain & Local AI degen. Je ne fais pas juste des "petits projets"
 
 ### 🧩 Stack & Modules (01 → 06)
 
-| `01` Langages | `02` Développement web | `03` Systèmes & Cloud | `04` Web3 & blockchain | `05` IA locale & LLM | `06` Données & outils |
+| `01` Languages | `02` Web Development | `03` Systems & Cloud | `04` Web3 & Blockchain | `05` Local AI & LLM | `06` Data & Tools |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| • HTML<br>• CSS<br>• JavaScript<br>• TypeScript<br>• Python<br>• Rust<br>• Solidity<br>• Bash | • React<br>• Next.js<br>• Node.js<br>• Express<br>• Tailwind CSS<br>• API REST | • Linux<br>• Windows Server<br>• Active Directory<br>• Docker<br>• Déploiement cloud<br>• Administration serveur | • Solana<br>• Ethereum<br>• BNB Chain<br>• dApps<br>• Smart contracts<br>• Hardhat<br>• Foundry | • Modèles de langage<br>• Déploiement local<br>• Inférence<br>• Intégration aux applications | • PostgreSQL<br>• MongoDB<br>• Firebase<br>• Git<br>• GitHub<br>• VS Code<br>• Automatisation |
+| • HTML<br>• CSS<br>• JavaScript<br>• TypeScript<br>• Python<br>• Rust<br>• Solidity<br>• Bash | • React<br>• Next.js<br>• Node.js<br>• Express<br>• Tailwind CSS<br>• REST API | • Linux<br>• Windows Server<br>• Active Directory<br>• Docker<br>• Cloud Deployment<br>• Server Administration | • Solana<br>• Ethereum<br>• BNB Chain<br>• dApps<br>• Smart Contracts<br>• Hardhat<br>• Foundry | • Language Models<br>• Local Deployment<br>• Inference<br>• App Integration | • PostgreSQL<br>• MongoDB<br>• Firebase<br>• Git<br>• GitHub<br>• VS Code<br>• Automation |
 
 ---
 
